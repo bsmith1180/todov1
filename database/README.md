@@ -81,20 +81,6 @@ Specify custom database location:
 python init_db.py --db /path/to/custom.db
 ```
 
-### Option 3: Verify Database
-
-Check database schema and statistics:
-
-```bash
-python verify_db.py
-```
-
-This will display:
-- All tables, indexes, and triggers
-- User and todo counts
-- Sample data
-- Database file size
-
 ### Option 2: Using SQLite CLI
 
 Initialize schema only:
@@ -109,6 +95,35 @@ Initialize with seed data:
 sqlite3 ../backend/app.db < schema.sql
 sqlite3 ../backend/app.db < seed.sql
 ```
+
+### Option 3: Verify Database
+
+Check database schema and statistics:
+
+```bash
+python verify_db.py
+```
+
+This will display:
+- All tables, indexes, and triggers
+- User and todo counts
+- Sample data
+- Database file size
+
+### Option 3: Verify Database
+
+Check database schema and statistics:
+
+```bash
+python verify_db.py
+```
+
+This will display:
+- All tables, indexes, and triggers
+- User and todo counts
+- Sample data
+- Database file size
+
 
 ## Seed Data
 
